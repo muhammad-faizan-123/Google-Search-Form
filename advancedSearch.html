@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Google Advanced Search Form</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        #screen {
+            /* border: 1px solid black; */
+        }
+
+        .chScreen {
+            margin-left: 85px;
+        }
+
+        #rightLinks {
+            /* text-align: right; */
+            border: 1px solid blue;
+            margin-top: 20px;
+            padding: 15px 0px 40px 87px;
+            border-color: white white rgb(196, 191, 191) white;
+        }
+
+        #rightLinks>a {
+            color: #1a0dab;
+            text-decoration: none;
+            margin-right: 50px;
+        }
+
+        .heading {
+            margin: 45px 0px;
+        }
+
+        .header {
+            margin-top: 30px;
+            width: 200%;
+            /* border: 1px solid blue; */
+        }
+
+        h3 {
+            font-size: 19px;
+        }
+
+        .prntFrm {
+            display: grid;
+            /* grid-template-columns: 150px 350px; */
+            grid-template-columns: 150px minmax(0, 1fr);
+            /* border: 1px solid blue; */
+        }
+
+        .txt {
+            /* margin: 11px; */
+            align-self: center;
+            /* border: 1px solid red; */
+        }
+
+        .bar {
+            /* border: 1px solid black; */
+            align-self: center;
+            margin: 17px;
+        }
+
+        select {
+            width: 340px;
+            height: 47px;
+            /* align-self: center; */
+            margin: 17px;
+            background-color: white;
+            border: 1px solid grey;
+            border-radius: 4px;
+            color: rgb(85, 85, 85);
+        }
+
+        input {
+            width: 330px;
+            height: 40px;
+            border-radius: 4px;
+            border: 1px solid grey;
+            /* box-shadow: 0px 0px 1px 1px black ; */
+        }
+
+        @media (max-width: 800px) {
+            .grandFrm {
+                width: 100%;
+            }
+
+            .prntFrm {
+                grid-template-columns: 90%;
+                /* border: 1px solid grey; */
+            }
+
+            input,
+            .bar {
+                width: 98%;
+                height: 35px;
+                margin: 0;
+            }
+
+            select {
+                width: 98%;
+                height: 40px;
+                margin: 0;
+            }
+
+            .btn {
+                width: 88% !important;
+                margin-top: 23px;
+            }
+
+            .header {
+                margin-top: 50px;
+                width: 100%;
+            }
+
+            .chScreen {
+                margin-left: 20px;
+                /* border: 1px solid red; */
+            }
+
+            .txt {
+                margin-top: 15px;
+            }
+
+            .txt1 {
+                margin-top: 0;
+            }
+
+            .sideLinks {
+                /* border: 1px solid red; */
+                margin: 0px !important;
+                padding-top: 25px;
+            }
+
+            .sideLinks>a,
+            h3 {
+                margin-left: 0px !important;
+            }
+
+            .btn {
+                margin-bottom: 10px !important;
+            }
+
+            /*     .sideLinks > h3 {
+        margin-left: 0px !important;
+    } */
+        }
+
+        .theG {
+            display: flex;
+            flex-wrap: wrap;
+            /* border: 2px solid black; */
+        }
+
+        .sideLinks {
+            /*     border: 2px solid black; */
+            width: 400px;
+            height: 200px;
+            /*             margin: 25px; */
+            /*             background-color: greenyellow; */
+            /*     color: #1a0dab; */
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 22px;
+            font-style: normal;
+            font-weight: 400;
+            margin-top: 0px;
+            margin-left: 60px;
+            /*         border: 1px solid black; */
+        }
+
+        .sideLinks>h3 {
+            font-size: 22px;
+            margin-left: 13px;
+            margin-top: 1px;
+            /*     border: 1px solid black; */
+        }
+
+        .sideLinks>a {
+            display: block;
+            margin: 13px;
+            color: #1a0dab;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline !important;
+        }
+
+        h1 {
+            font-size: 26px;
+        }
+
+        h2 {
+            font-size: 23px;
+            margin: 0;
+        }
+
+        h3,
+        h1,
+        h2,
+        option {
+            font-family: sans-serif, arial;
+            color: rgb(85, 85, 85);
+            font-weight: lighter;
+        }
+
+        h3 {
+            font-size: 14.5px;
+            color: rgb(85, 85, 85);
+            font-weight: lighter;
+        }
+
+        .btn {
+            /* border: 1px solid black; */
+            /*     align-items: end; */
+            width: 100%;
+            margin-bottom: 50px;
+            text-align: end;
+
+        }
+
+        .btn>input {
+            /*     margin-left: 500px; */
+
+            width: 130px;
+            border-radius: 50px;
+            /*     background-color: blue; */
+            background: #0b57d0;
+            color: white;
+            font-family: sans-serif, arial;
+        }
+
+        .prntFrm>.pm {
+            /* border: 1px solid black; */
+            width: 0%;
+            margin-left: 200px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div id="rightLinks">
+        <a href="index.html">Google Search</a>
+    </div>
+    <div id="screen">
+        <div class="chScreen">
+
+
+            <div class="heading">
+                <h1>Advanced Search</h1>
+            </div>
+
+            <div class="theG">
+                <div class="grandFrm">
+                    <div>
+                        <h2>Find pages with</h2>
+                    </div>
+
+                    <div>
+                        <Form class="prntFrm" action="https://www.google.com/search">
+                            <div class="txt txt1">
+                                <h3>All of these words:</h3>
+                            </div>
+                            <div class="bar">
+                                <input type="text" name="as_q">
+                            </div>
+                            <div class="txt">
+                                <h3>This exact word or phrase:</h3>
+                            </div>
+                            <div class="bar">
+                                <input type="text" name="as_epq">
+                            </div>
+                            <div class="txt">
+                                <h3>None of these words:</h3>
+                            </div>
+                            <div class="bar">
+                                <input type="text" name="as_eq">
+                            </div>
+                            <div class="txt">
+                                <h3>Site or domain:</h3>
+                            </div>
+                            <div class="bar">
+                                <input type="text" name="as_sitesearch">
+                            </div>
+                            <!-- </Form> -->
+                            <!-- </div> -->
+
+                            <div class="header">
+                                <h2>Then narrow your results by</h2>
+                            </div>
+
+                            <div class="pm"></div>
+                            <!-- <div> -->
+                            <!-- <Form class="prntFrm" action="https://www.google.com/search"> -->
+                            <div class="txt txt1">
+                                <h3>File type:</h3>
+                            </div>
+                            <!-- <div class="bar"> -->
+                            <!-- <input type="text"> -->
+                            <select name="as_filetype" id="">
+                                <option value="">Any format</option>
+                                <option value="pdf">Adobe Acrobate PDF (.pdf)</option>
+                                <option value="ps">Adobe Postscipt (.ps)</option>
+                                <option value="dwf">Autodesk DWF (.dwf)</option>
+                                <option value="kml">Google Earth KML (.kml)</option>
+                            </select>
+                            <!-- </div> -->
+                            <div class="txt">
+                                <h3>Last update:</h3>
+                            </div>
+                            <!-- <div class="bar"> -->
+                            <select name="as_qdr" id="">
+                                <option value="">Any time</option>
+                                <option value="h">Past hour</option>
+                                <option value="d">Past 24 hours</option>
+                                <option value="w">Past week</option>
+                                <option value="m">Past month</option>
+                            </select>
+                            <!-- </div> -->
+                            <div class="txt">
+                                <h3>Language:</h3>
+                            </div>
+                            <!-- <div class="bar"> -->
+                            <select name="lr" id="">
+                                <option value="">Any language</option>
+                                <option value="lang_af">Afrikaans</option>
+                                <option value="lang_ar">Arabic</option>
+                                <option value="lang_hy">Armenian</option>
+                                <option value="lang_be">Belarusian</option>
+                            </select>
+                            <!-- </div> -->
+                            <div class="txt">
+                                <h3>Region:</h3>
+                            </div>
+                            <!-- <div class="bar"> -->
+                            <select name="cr" id="">
+                                <option value="">Any region</option>
+                                <option value="countryAF">Afghanistan</option>
+                                <option value="countryAL">Albania</option>
+                                <option value="countryDZ">Algeria</option>
+                                <option value="countryAS">American Samoa</option>
+
+                            </select>
+                            <!-- </div> -->
+                            <div class="txt">
+                                <h3>Usage rights:</h3>
+                            </div>
+                            <!-- <div class="bar"> -->
+                            <select name="tbs" value="" id="">
+                                <option value="">Not filtered by licence</option>
+                                <option value="f">Free of charge to use or share</option>
+                                <option value="fc">Free of charge to use or share, even commercially</option>
+                                <option value="fm">Free of charge to use, share or modify</option>
+                                <option value="fmc">Free of charge to use, share or modify, even commercially</option>
+                            </select>
+                    </div>
+                    <div></div>
+                    <div class="btn">
+                        <input type="submit" value="Advanced Search">
+                    </div>
+                    </Form>
+                </div>
+                <div class="sideLinks">
+                    <h3>You can also</h3>
+                    <a href="https://support.google.com/websearch?p=adv_pages_visited&hl=en-PK">Search pages that you've
+                        visited</a>
+                    <a href="https://support.google.com/websearch?p=adv_operators&hl=en-PK">Learn how to use
+                        operators</a>
+                    <a href="https://www.google.com/preferences?hl=en-PK"> Customise your search settings</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

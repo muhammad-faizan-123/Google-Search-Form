@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Google Search Form</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        #rightLinks {
+            text-align: right;
+            /* border: 1px solid blue; */
+            padding-top: 20px;
+
+        }
+
+        #rightLinks a {
+
+            margin-right: 50px;
+        }
+
+        #logo>img {
+            width: 310px;
+        }
+
+        #search {
+
+            padding: 11px;
+            text-align: center;
+            /* border: 1px solid green;    */
+
+        }
+
+        #frm {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #search-box,
+        form {
+            /* border: 1px solid black; */
+            width: 100%;
+            max-width: 700px;
+
+        }
+
+        [type="text"] {
+            width: 90%;
+            /* max-width: 700px; */
+            border-radius: 50px;
+            height: 50px;
+            margin: 10px;
+            border: 1px solid #d8d0d0;
+        }
+
+        [type="text"]:hover {
+            box-shadow: 0px 1px 2px 1.2px #d6d3d3;
+        }
+
+        #parentBtn {
+            /* border: 1px solid red; */
+            display: grid;
+            grid-template-columns: 120px 140px;
+            column-gap: 30px;
+            justify-content: center;
+            padding-bottom: 15px;
+        }
+
+        .btn {
+            margin-top: 11px;
+            font-family: sans-serif, arial;
+            font-size: 14px;
+            /* border: none; */
+            border-radius: 6px;
+            background-color: white;
+            color: rgb(41, 39, 39);
+            padding: 7px;
+            border: 1px solid transparent;
+        }
+
+        .btn:hover {
+            /* box-shadow: 0 0 1px rgb(56, 56, 56); */
+            box-shadow: 0 1px 1px rgba(0, 0, 0, .1);
+            background-color: #f8f9fa;
+            border: 1px solid #dadce0;
+            color: #202124;
+        }
+
+        #screen {
+            min-height: 99vh;
+            /* display: flex;
+                flex-direction: column;
+                align-items: stretch; */
+            padding: 0;
+            margin: 0;
+        }
+
+        /* #screen > :first-child{ */
+        .a {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0;
+            /* margin: 0; */
+            /* height: 100%; */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="screen">
+        <div id="rightLinks">
+            <a href="advancedSearch.html">Advanced Search</a>
+        </div>
+
+        <div class="a" id="search">
+            <div id="logo">
+                <img src="Google logo.png" alt="">
+            </div>
+            <div id="frm">
+                <form action="https://www.google.com/search">
+                    <div id="search-box">
+                        <input id="search-input" type="text" name="q">
+                    </div>
+                    <div id="parentBtn">
+                        <input class="btn" type="submit" value="Google Search">
+                        <input class="btn" type="submit" id="lucky" name="btnI" value="I'm Feeling Lucky">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
