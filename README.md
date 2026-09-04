@@ -4,6 +4,10 @@ A responsive recreation of Google's search interface developed as **Project 0 of
 
 The project recreates the main Google Search page, and Google Advanced Search interfaces using HTML and CSS, with forms configured to submit searches through Google's search URL parameters.
 
+## Live Demo
+
+View Live Website: https://muhammad-faizan-123.github.io/Google-Search-Form/
+
 ## Features
 
 - Google Search page
