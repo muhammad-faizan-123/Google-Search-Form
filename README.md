@@ -62,22 +62,6 @@ Google Search Form/
 └── README.md
 ```
 
-> The project structure above should be adjusted to match the actual final folder structure of the repository.
-
-## Screenshots
-
-### Google Search
-
-![Google Search](screenshots/google-search.png)
-
-### Google Advanced Search
-
-![Google Advanced Search](screenshots/google-advanced-search.png)
-
-### Responsive Design
-
-![Responsive Design](screenshots/responsive-design.png)
-
 ## Learning Objectives
 
 This project was developed to practice:
@@ -85,7 +69,7 @@ This project was developed to practice:
 - Structuring webpages using HTML
 - Creating forms and submitting GET requests
 - Working with URL query parameters
-- Styling interfaces with CSS
+- Styling interfaces with inline CSS
 - Using Flexbox and CSS Grid for layout
 - Implementing responsive designs with media queries
 - Recreating an existing interface from a visual reference
@@ -98,19 +82,6 @@ This project was completed as part of:
 **CS50's Web Programming with Python and JavaScript (CS50W)**
 
 **Project 0 — Search**
-
-## Learning Objectives
-
-This project was developed to practice:
-
-- Structuring webpages using HTML
-- Creating forms and submitting GET requests
-- Working with URL query parameters
-- Styling interfaces with CSS
-- Using Flexbox and CSS Grid for layout
-- Implementing responsive designs with media queries
-- Recreating an existing interface from a visual reference
-- Using Git and GitHub for version control
 
 ## Author
 
