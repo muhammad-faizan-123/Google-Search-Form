@@ -6,7 +6,7 @@ The project recreates the main Google Search page, and Google Advanced Search in
 
 ## Live Demo
 
-View Live Website: https://m-faizan-123.github.io/Google-Search-Form/
+https://m-faizan-123.github.io/Google-Search-Form/
 
 ## Features
 
