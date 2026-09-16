@@ -86,3 +86,9 @@ This project was completed as part of:
 ## Author
 
 Muhammad Faizan
+
+---
+
+## Disclaimer
+
+⚠️ This is an **educational project only** and is **NOT affiliated with Google Inc.** This project was created for learning purposes as part of the CS50W course.
