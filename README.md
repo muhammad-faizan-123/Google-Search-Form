@@ -6,7 +6,7 @@ The project recreates the main Google Search page, and Google Advanced Search in
 
 ## Live Demo
 
-https://m-faizan-123.github.io/Google-Search-Form/
+https://google-search-form.netlify.app
 
 ## Features
 
